@@ -13,7 +13,7 @@ return Application::configure(basePath: dirname(__DIR__))
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->web(append: [
         
-            // Đảm bảo bạn đang sử dụng Middleware TÙY CHỈNH cho CSRF
+            
             \App\Http\Middleware\CustomVerifyCsrfToken::class, 
         ]);
     })
